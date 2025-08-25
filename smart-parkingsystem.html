@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Parking System</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #f4f8fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Hero Section */
+    header {
+      background: url('https://images.unsplash.com/photo-1506521781263-d8422e82f27a') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,50,0.6);
+    }
+
+    .hero {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      color: #00d4ff;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+      color: #f1f1f1;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      margin: 10px;
+      font-size: 1.1em;
+      font-weight: bold;
+      color: white;
+      background: linear-gradient(45deg, #007bff, #00d4ff);
+      text-decoration: none;
+      border-radius: 30px;
+      transition: all 0.3s ease-in-out;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+      background: linear-gradient(45deg, #00d4ff, #007bff);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .features {
+      background: #ffffff;
+    }
+
+    .features h2, .how-it-works h2, .contact h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #007bff;
+      letter-spacing: 1px;
+    }
+
+    .features .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #e9f5ff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: #d1eeff;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .card h3 {
+      color: #00aaff;
+      margin-bottom: 15px;
+    }
+
+    /* How it Works */
+    .how-it-works {
+      background: linear-gradient(135deg, #007bff, #00d4ff);
+      color: white;
+    }
+/* Contact Section */
+    .contact {
+      background: #111;
+      color: white;
+    }
+
+    .contact p {
+      font-size: 1.1rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #0a0a0a;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <header>
+    <div class="hero">
+      <h1>Smart Parking System</h1>
+      <p>Find, reserve, and manage parking spaces in real-time with IoT-enabled smart technology.</p>
+      <a href="#features" class="btn">Explore Features</a>
+      <a href="#contact" class="btn">Contact Us</a>
+    </div>
+  </header>
+<!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Smart Parking System </p>
+  </footer>
+</body>
+</html>
